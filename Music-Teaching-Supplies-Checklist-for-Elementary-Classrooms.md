@@ -1,0 +1,25 @@
+<p style="text-align: justify;">Teaching music in an elementary classroom can be a lot of fun, but, having the right<strong> music teaching supplies</strong>&nbsp;can make all the difference. A properly equipped classroom not only makes the lesson more interesting, but also allows the young student to experience music as close as possible. From simple as flutes and whistles to as complex as calculators, having tools gives the student every opportunity to have practical lessons in rhythm, melody and at least the basics of music.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<h2 style="text-align: justify;">1. Rhythm Instruments</h2>
+<p style="text-align: justify;">Rhythm instruments are one of the requirements to have in the elementery school music classrooms. Tambourines, hand drums or rhythm sticks are easy to handle and are ideal for teaching matters concerning rhythm to the young students. These tools help students introduce simple beat/patterns to the task of teaching timing and coordination among students.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">Other possible small percussion instruments are also portable and can be incorporated into many<strong> music lesson plans</strong> for teaching music to elementary-level students. Ideally, they can be threaded into singing exercises or as support to <strong>general music unit plans</strong> on rhythm and tempo. They help to structure lessons, and they help to maintain student interest.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: center;"><img src="http://justpaste.me/upload/20241029/661e-6d74256fc225bbeb3feffcb47ef9/unnamed.jpg" alt="" width="282" height="287" /></p>
+<p style="text-align: justify;">&nbsp;</p>
+<h2 style="text-align: justify;">2. Melodic Instruments</h2>
+<p style="text-align: justify;">Percussion instruments, including the xylophone, recorder, and small keyboard introduce the students to pitch and melody. Teaching xylophones and glockenspiels in <strong>K-8 <a href="https://mymusicjournal.org/shop/">music curriculum</a>&nbsp;is </strong>appropriate for young students as it is easy to teach music scales and musical patterns using the instruments. Recorders can be taken after the later part of the elementary grades once students have become accustomed with carrying melodies.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<h2 style="text-align: justify;">3. Supporting Visuals and Other Music Theory Resources</h2>
+<p style="text-align: justify;">Tangibles are especially important while teaching such concepts as notes and rhythms on the instance of learning music. Musical notes, rhythms and scales as displayed on posters help the students to refresh their understanding as new concepts are presented. Furthermore, flash cards and simple <strong>music textbooks</strong> for elementary students to revise what they have been taught in class.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<h2 style="text-align: justify;">4. Sheet Music and Songbooks</h2>
+<p style="text-align: justify;">Sheet music and age apropos song books should be made available to both the teacher and the students. To help the student to notice different styles and types of songs, one should include folk songs as well as songs that are popular nowadays. It is incredibly handy for developing rather <strong>general music curriculum</strong> for music classes, as well as to find songs which can be used in classes with references to certain holidays or events.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<h2 style="text-align: justify;">5. Music Journals and Reflection Tools</h2>
+<p style="text-align: justify;"><strong>Music journal </strong>enables students to write down what they learn in every lesson including new song, rhythm or an instrument. It also should include journaling wherein the student can participate in drawing, writing or describing several experiences with music. This makes the habit of journaling increase the student&rsquo;s self expression and helps teachers to understand each student&rsquo;s progress.</p>
+<p style="text-align: center;"><img src="http://justpaste.me/upload/20241029/661e-6d74256fc225bbeb3feffcb47ef9/a.PNG" alt="" /></p>
+<p style="text-align: justify;">&nbsp;</p>
+<h2 style="text-align: justify;">Conclusion</h2>
+<p style="text-align: justify;"><strong><a href="https://mymusicjournal.org/">Music teaching supplies</a></strong> should be selected properly and with their help music classrooms at elementary can be bright and filled with more creativity. Starting from the rhythm instruments to the music journals, almost everything on this list is useful in some way to enable students to find meaning in music. My Music Journal hopes to be of assistance to teachers and parents with materials that supplement our music education. Use these in your classroom and you&rsquo;ll see how the students&rsquo; love for music increases with each lesson taught.</p>
